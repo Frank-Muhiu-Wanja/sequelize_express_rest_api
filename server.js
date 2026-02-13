@@ -3,7 +3,7 @@ const cors = require("cors");
 const app = express();
 require("dotenv").config();
 
-// Use 'http' and fix the 'localhost' spelling
+// Use 'http' 
 // 1. Define who is allowed to talk to your server
 var corOptions = {
   origin: "https://localhost:8001",
